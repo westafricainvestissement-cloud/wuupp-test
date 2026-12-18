@@ -31,8 +31,18 @@
 <script>
 (function () {
   var home = "/wuupp-test/";
-  var mine = "entry-7d72c898ac59dcb862c65d26739f8980.js";
-  var busy = false;
+  var mine = "entry-c2b35ba1cb23c1c550752eae636a653c.js";
+  var busy = false, first = true;
+  function offer() {
+    if (document.getElementById('wuupp-maj')) return;
+    var b = document.createElement('button');
+    b.id = 'wuupp-maj';
+    b.type = 'button';
+    b.textContent = 'Nouvelle version de Wuupp disponible · Toucher pour mettre à jour';
+    b.setAttribute('style', 'position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:99999;max-width:92%;padding:12px 18px;border:0;border-radius:999px;background:#23879A;color:#fff;font:600 15px system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer');
+    b.addEventListener('click', function () { location.replace(home + '?v=' + Date.now()); });
+    document.body.appendChild(b);
+  }
   function check() {
     if (busy) return; busy = true;
     fetch(home + 'index.html?v=' + Date.now(), { cache: 'no-store' })
@@ -44,11 +54,14 @@
         var k = 'wuupp-maj', last = {};
         try { last = JSON.parse(sessionStorage.getItem(k) || '{}'); } catch (e) {}
         if (last.to === m[0] && Date.now() - last.at < 60000) return;
+        // Quelqu'un est en train d'écrire : on propose au lieu de recharger (rien n'est perdu).
+        var typing = [].some.call(document.querySelectorAll('input:not([type=file]), textarea'), function (e) { return e.value && e.value.trim(); });
+        if (typing && !first) return offer();
         try { sessionStorage.setItem(k, JSON.stringify({ to: m[0], at: Date.now() })); } catch (e) {}
         location.replace(home + '?v=' + Date.now());
       })
       .catch(function () {})
-      .then(function () { busy = false; });
+      .then(function () { busy = false; first = false; });
   }
   check();
   document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
@@ -62,6 +75,6 @@
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/wuupp-test/_expo/static/js/web/entry-7d72c898ac59dcb862c65d26739f8980.js" defer></script>
+  <script src="/wuupp-test/_expo/static/js/web/entry-c2b35ba1cb23c1c550752eae636a653c.js" defer></script>
 </body>
 </html>
