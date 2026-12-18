@@ -24,13 +24,38 @@
       }
     </style>
   <meta name="theme-color" content="#F7941D">
-<link rel="icon" href="/wuupp-test/favicon.ico"/></head>
+<link rel="icon" href="/wuupp-test/favicon.ico"/>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+<meta http-equiv="Pragma" content="no-cache" />
+<meta http-equiv="Expires" content="0" />
+<script>
+(function () {
+  var home = "/wuupp-test/";
+  var mine = "entry-2f44a3677e38c98990de668662bfe723.js";
+  var busy = false;
+  function check() {
+    if (busy) return; busy = true;
+    fetch(home + 'index.html?v=' + Date.now(), { cache: 'no-store' })
+      .then(function (r) { return r.ok ? r.text() : ''; })
+      .then(function (t) {
+        var m = t.match(/entry-[0-9a-f]+\.js/);
+        if (m && m[0] !== mine) location.replace(home + '?v=' + Date.now());
+      })
+      .catch(function () {})
+      .then(function () { busy = false; });
+  }
+  check();
+  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
+  setInterval(function () { if (document.visibilityState === 'visible') check(); }, 300000);
+})();
+</script>
+</head>
 
   <body>
     <!-- Use static rendering with Expo Router to support running without JavaScript. -->
     <noscript> You need to enable JavaScript to run this app. </noscript>
     <!-- The root element for your Expo app. -->
     <div id="root"></div>
-  <script src="/wuupp-test/_expo/static/js/web/entry-b632aace9e404d6182a73e24764cff63.js" defer></script>
+  <script src="/wuupp-test/_expo/static/js/web/entry-2f44a3677e38c98990de668662bfe723.js" defer></script>
 </body>
 </html>
