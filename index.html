@@ -39,7 +39,13 @@
       .then(function (r) { return r.ok ? r.text() : ''; })
       .then(function (t) {
         var m = t.match(/entry-[0-9a-f]+\.js/);
-        if (m && m[0] !== mine) location.replace(home + '?v=' + Date.now());
+        if (!m || m[0] === mine) return;
+        // Pendant la mise en ligne, certains serveurs donnent encore l'ancienne page : une seule tentative par minute.
+        var k = 'wuupp-maj', last = {};
+        try { last = JSON.parse(sessionStorage.getItem(k) || '{}'); } catch (e) {}
+        if (last.to === m[0] && Date.now() - last.at < 60000) return;
+        try { sessionStorage.setItem(k, JSON.stringify({ to: m[0], at: Date.now() })); } catch (e) {}
+        location.replace(home + '?v=' + Date.now());
       })
       .catch(function () {})
       .then(function () { busy = false; });
