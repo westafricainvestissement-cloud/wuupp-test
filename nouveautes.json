@@ -1,6 +1,13 @@
 {
-  "version": "2026-12-19-2330",
+  "version": "2026-12-19-2345",
   "notes": [
+    {
+      "version": "2026-12-19-2345",
+      "date": "19 décembre, 23 h 45",
+      "points": [
+        "La commande vocale en wolof est retirée pour le moment : elle reviendra avec une solution plus fiable. « Parle à Wuupp » et la dictée marchent en français."
+      ]
+    },
     {
       "version": "2026-12-19-2330",
       "date": "19 décembre, 23 h 30",
