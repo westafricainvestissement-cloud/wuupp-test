@@ -1,6 +1,13 @@
 {
-  "version": "2026-12-19-1645",
+  "version": "2026-12-19-1700",
   "notes": [
+    {
+      "version": "2026-12-19-1700",
+      "date": "19 décembre, 17 h",
+      "points": [
+        "Plainte : l’IA écoute ton récit enregistré (français ou wolof), l’écrit au propre, puis rédige ta plainte. Tu relis, tu corriges et tu valides."
+      ]
+    },
     {
       "version": "2026-12-19-1630",
       "date": "19 décembre, 16 h 30",
