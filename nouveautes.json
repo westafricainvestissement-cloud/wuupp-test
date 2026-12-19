@@ -1,6 +1,15 @@
 {
-  "version": "2026-12-19-2245",
+  "version": "2026-12-19-2330",
   "notes": [
+    {
+      "version": "2026-12-19-2330",
+      "date": "19 décembre, 23 h 30",
+      "points": [
+        "« Parle à Wuupp » t’écoute maintenant tout seul après t’avoir parlé : dis ce que tu veux faire, Wuupp ouvre la bonne page.",
+        "Tu peux parler en français ou en wolof (choix « Je parle : Français / Wolof »). L’IA de Wuupp comprend aussi le mélange des deux.",
+        "Partout où l’on écrit, le micro permet de dicter, en français ou en wolof (le texte est écrit en français). Écrire et parler restent toujours possibles, ensemble."
+      ]
+    },
     {
       "version": "2026-12-19-2245",
       "date": "19 décembre, 22 h 45",
