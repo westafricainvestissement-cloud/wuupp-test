@@ -1,6 +1,16 @@
 {
-  "version": "2026-12-18-2330",
+  "version": "2026-12-19-1330",
   "notes": [
+    {
+      "version": "2026-12-19-1330",
+      "date": "19 décembre, 13 h 30",
+      "points": [
+        "Messages vocaux : dans une conversation, touche le micro orange, parle (60 s maximum), puis touche la flèche verte pour envoyer. La poubelle annule.",
+        "Pour écrire en parlant, utilise le petit bouton dans la zone de texte.",
+        "Sonneries : choisis Wuupp, Douce, Alarme ou Silencieux dans Notifications (la cloche en haut de l’accueil). Les alertes disparition sonnent toujours.",
+        "Notifications du téléphone même quand Wuupp est en arrière-plan : touche « Recevoir aussi quand l’app est fermée » dans Notifications."
+      ]
+    },
     {
       "version": "2026-12-18-2330",
       "date": "18 décembre, 23 h 30",
