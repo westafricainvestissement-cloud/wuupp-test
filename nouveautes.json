@@ -1,6 +1,14 @@
 {
-  "version": "2026-12-19-1830",
+  "version": "2026-12-19-1900",
   "notes": [
+    {
+      "version": "2026-12-19-1900",
+      "date": "19 décembre, 19 h",
+      "points": [
+        "Plainte : un bip et le bandeau « Plainte enregistrée ✓ » te confirment qu’elle est prête.",
+        "Ton prénom, ton nom et ton numéro de téléphone sont obligatoires dans la plainte. Ils sont déjà remplis d’après ton compte : tu vérifies et tu continues."
+      ]
+    },
     {
       "version": "2026-12-19-1830",
       "date": "19 décembre, 18 h 30",
