@@ -1,6 +1,15 @@
 {
-  "version": "2026-12-19-1330",
+  "version": "2026-12-19-1345",
   "notes": [
+    {
+      "version": "2026-12-19-1345",
+      "date": "19 décembre, 13 h 45",
+      "points": [
+        "Tes messages affichent « 🕓 envoi… » puis « ✓✓ envoyé » dès qu’ils sont partis, avec un petit bip.",
+        "Quand tu publies une annonce, un bip et le bandeau « Annonce en ligne ✓ » te confirment qu’elle est visible par tous.",
+        "Si un envoi échoue, tu vois « ⚠ pas envoyé » : réessaie."
+      ]
+    },
     {
       "version": "2026-12-19-1330",
       "date": "19 décembre, 13 h 30",
