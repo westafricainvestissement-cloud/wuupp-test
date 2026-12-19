@@ -1,6 +1,15 @@
 {
-  "version": "2026-12-19-1910",
+  "version": "2026-12-19-2030",
   "notes": [
+    {
+      "version": "2026-12-19-2030",
+      "date": "19 décembre, 20 h 30",
+      "points": [
+        "Vérifier par photo : l’IA reconnaît l’objet, puis compare ta photo à celles des objets déclarés volés, perdus, trouvés ou engardés.",
+        "Personnes disparues : Wuupp propose les fiches « personne trouvée » qui pourraient correspondre (d’après la description, jamais le visage).",
+        "Sur ta fiche de disparition, un bouton prépare ta déclaration à la Police ou à la Gendarmerie."
+      ]
+    },
     {
       "version": "2026-12-19-1900",
       "date": "19 décembre, 19 h",
