@@ -1,6 +1,15 @@
 {
-  "version": "2026-12-19-2345",
+  "version": "2026-12-20-0015",
   "notes": [
+    {
+      "version": "2026-12-20-0015",
+      "date": "20 décembre, 0 h 15",
+      "points": [
+        "Nouveau design « Agent de nuit » : écran sombre, plus calme et plus lisible, gros textes et gros boutons.",
+        "Nouveau logo : l’agent au chapeau et aux lunettes orange, dans un bouclier. Il sert aussi d’icône sur le téléphone.",
+        "Toutes les fonctions restent les mêmes, avec la même sécurité."
+      ]
+    },
     {
       "version": "2026-12-19-2345",
       "date": "19 décembre, 23 h 45",
