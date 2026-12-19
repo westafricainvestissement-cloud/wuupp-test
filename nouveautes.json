@@ -1,6 +1,14 @@
 {
-  "version": "2026-12-19-1430",
+  "version": "2026-12-19-1545",
   "notes": [
+    {
+      "version": "2026-12-19-1545",
+      "date": "19 décembre, 15 h 45",
+      "points": [
+        "Sur ta propre annonce de perte ou de vol, un bouton « Porter plainte » (facultatif) prépare ta plainte avec l’objet, la date et le lieu déjà remplis.",
+        "Ta plainte reste privée : les autres utilisateurs ne la voient jamais."
+      ]
+    },
     {
       "version": "2026-12-19-1430",
       "date": "19 décembre, 14 h 30",
