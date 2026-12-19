@@ -1,6 +1,15 @@
 {
-  "version": "2026-12-19-2130",
+  "version": "2026-12-19-2215",
   "notes": [
+    {
+      "version": "2026-12-19-2215",
+      "date": "19 décembre, 22 h 15",
+      "points": [
+        "Après chaque vérification avant achat, tu reçois un message avec le résultat : « déclaré volé », « déclaré perdu », « à contrôler » ou « aucune déclaration ». Il reste dans Notifications.",
+        "Nouveau : vérifier un objet sans numéro (bijou, sac, montre) par sa description : type, couleur, gravure.",
+        "En publiant un bijou ou un objet, tu peux ajouter son numéro de série ou son poinçon pour qu’un acheteur puisse le vérifier."
+      ]
+    },
     {
       "version": "2026-12-19-2130",
       "date": "19 décembre, 21 h 30",
