@@ -1,6 +1,15 @@
 {
-  "version": "2026-12-19-2215",
+  "version": "2026-12-19-2245",
   "notes": [
+    {
+      "version": "2026-12-19-2245",
+      "date": "19 décembre, 22 h 45",
+      "points": [
+        "Nouvelle page « Toutes les annonces » : tous les objets déclarés perdus ou volés, avec le Top 3, 5, 10 et 20 à la une (onglet Objets).",
+        "Le Top 20 s’ajoute aux places à mettre en avant sur ton annonce.",
+        "Nouvelle page « Toutes les personnes disparues » (onglet Disparus) : toujours gratuite, les enfants et les plus récentes d’abord."
+      ]
+    },
     {
       "version": "2026-12-19-2215",
       "date": "19 décembre, 22 h 15",
