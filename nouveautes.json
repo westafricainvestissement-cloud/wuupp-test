@@ -1,6 +1,15 @@
 {
-  "version": "2026-12-20-0045",
+  "version": "2026-12-20-0130",
   "notes": [
+    {
+      "version": "2026-12-20-0130",
+      "date": "20 décembre, 1 h 30",
+      "points": [
+        "Nouvelle annonce plus simple : tu dis (ou tu écris) ce que c’est, où et quand. Wuupp remplit l’annonce, tu vérifies d’un coup d’œil et tu publies.",
+        "Plainte : Wuupp choisit seul le bon service d’après le lieu. Tu gardes juste le choix Police ou Gendarmerie.",
+        "La saisie vocale reste toujours en français."
+      ]
+    },
     {
       "version": "2026-12-20-0045",
       "date": "20 décembre, 0 h 45",
