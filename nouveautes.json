@@ -1,6 +1,14 @@
 {
-  "version": "2026-12-20-0015",
+  "version": "2026-12-20-0045",
   "notes": [
+    {
+      "version": "2026-12-20-0045",
+      "date": "20 décembre, 0 h 45",
+      "points": [
+        "Porter plainte devient très simple : tu touches le gros micro et tu racontes ce qui s’est passé. Wuupp en tire la nature des faits, la date, le lieu et les objets.",
+        "Tu vérifies en un coup d’œil et tu corriges seulement ce qui est faux. Plus besoin de connaître le nom du commissaire : Wuupp propose le bon commissariat ou la bonne brigade d’après le lieu, et tu peux le changer dans le texte final."
+      ]
+    },
     {
       "version": "2026-12-20-0015",
       "date": "20 décembre, 0 h 15",
