@@ -1,6 +1,13 @@
 {
-  "version": "2026-12-20-0300",
+  "version": "2026-12-20-0900",
   "notes": [
+    {
+      "version": "2026-12-20-0900",
+      "date": "20 décembre, 9 h",
+      "points": [
+        "Tu peux installer Wuupp sur ton téléphone avec la nouvelle icône (l’agent au chapeau et aux lunettes orange). Sur Android : menu ⋮ du navigateur, « Ajouter à l’écran d’accueil ». Sur iPhone : bouton Partager, « Sur l’écran d’accueil »."
+      ]
+    },
     {
       "version": "2026-12-20-0300",
       "date": "20 décembre, 3 h",
