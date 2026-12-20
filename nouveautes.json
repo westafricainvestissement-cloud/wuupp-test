@@ -1,6 +1,14 @@
 {
-  "version": "2026-12-20-0215",
+  "version": "2026-12-20-0300",
   "notes": [
+    {
+      "version": "2026-12-20-0300",
+      "date": "20 décembre, 3 h",
+      "points": [
+        "Wuupp a passé un audit de sécurité complet : tous les tests de fonctionnement réussis, et 14 attaques sur 15 bloquées sur la base en ligne. La dernière (lecture des messages) sera réglée avant le lancement public.",
+        "Tu peux tout tester : annonce dictée ou écrite, plainte en 3 écrans avec validation et QR code, page « Mes plaintes » dans Profil."
+      ]
+    },
     {
       "version": "2026-12-20-0215",
       "date": "20 décembre, 1 h",
