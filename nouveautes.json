@@ -1,6 +1,13 @@
 {
-  "version": "2026-12-20-0945",
+  "version": "2026-12-20-1030",
   "notes": [
+    {
+      "version": "2026-12-20-1030",
+      "date": "20 décembre, 10 h 30",
+      "points": [
+        "Après « Valider ma plainte », le bouton « Télécharger ma copie (PDF + QR code) » est juste sous le QR code, avec « Partager ma copie » (WhatsApp, e-mail…) sur les téléphones qui le permettent. Aussi dans Profil > Mes plaintes et sur la page d’essai."
+      ]
+    },
     {
       "version": "2026-12-20-0945",
       "date": "20 décembre, 9 h 45",
