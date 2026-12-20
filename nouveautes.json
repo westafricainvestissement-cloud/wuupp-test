@@ -1,6 +1,14 @@
 {
-  "version": "2026-12-20-0900",
+  "version": "2026-12-20-0945",
   "notes": [
+    {
+      "version": "2026-12-20-0945",
+      "date": "20 décembre, 9 h 45",
+      "points": [
+        "La plainte rédigée par l’IA est maintenant gratuite pour tout le monde : porter plainte ne doit jamais coûter d’argent.",
+        "Messages privés mieux protégés : seules les deux personnes d’une conversation peuvent la lire. Les conversations commencées avant cette mise à jour n’apparaissent plus : recommence-les depuis l’annonce."
+      ]
+    },
     {
       "version": "2026-12-20-0900",
       "date": "20 décembre, 9 h",
