@@ -1,6 +1,13 @@
 {
-  "version": "2026-12-20-1030",
+  "version": "2026-12-20-1100",
   "notes": [
+    {
+      "version": "2026-12-20-1100",
+      "date": "20 décembre, 11 h",
+      "points": [
+        "Wuupp existe en app Android de test : télécharge le fichier sur westafricainvestissement-cloud.github.io/wuupp-test/android/wuupp-test.apk, ouvre-le et accepte l’installation. Toutes les fonctions sont les mêmes et elle se met à jour toute seule."
+      ]
+    },
     {
       "version": "2026-12-20-1030",
       "date": "20 décembre, 10 h 30",
