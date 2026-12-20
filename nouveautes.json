@@ -1,6 +1,13 @@
 {
-  "version": "2026-12-20-1100",
+  "version": "2026-12-20-1530",
   "notes": [
+    {
+      "version": "2026-12-20-1530",
+      "date": "20 décembre, 15 h 30",
+      "points": [
+        "Nouveau : rapprochement automatique. Quand quelqu’un déclare un objet trouvé, Wuupp cherche seul les pertes qui lui ressemblent (numéro, marque, couleur, description, lieu, date) et prévient les deux personnes, avec les raisons. Les ressemblances s’affichent aussi sur ton annonce."
+      ]
+    },
     {
       "version": "2026-12-20-1100",
       "date": "20 décembre, 11 h",
