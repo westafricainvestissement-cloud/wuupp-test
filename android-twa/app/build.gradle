@@ -1,0 +1,32 @@
+plugins {
+    id 'com.android.application'
+}
+
+// App Android de test : elle ouvre le site des testeurs dans Chrome, en plein écran (Trusted Web Activity).
+// Toutes les fonctions du site marchent (voix, IA, photos, PDF, notifications) et chaque mise à jour du site
+// arrive dans l'app sans la réinstaller.
+android {
+    namespace 'com.wuupp.app'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'com.wuupp.app'
+        minSdk 21
+        targetSdk 34
+        versionCode 1
+        versionName '1.0-test'
+    }
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.debug
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'com.google.androidbrowserhelper:androidbrowserhelper:2.5.0'
+}

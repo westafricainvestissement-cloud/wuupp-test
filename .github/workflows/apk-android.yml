@@ -1,0 +1,34 @@
+# Fabrique l'app Android de test (fichier APK) et la dépose dans android/wuupp-test.apk du site.
+name: APK Android
+on:
+  push:
+    branches: [main]
+    paths: ['android-twa/**', '.github/workflows/apk-android.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: apk-android
+jobs:
+  apk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - name: Fabriquer l'APK
+        working-directory: android-twa
+        run: gradle assembleRelease --no-daemon --stacktrace
+      - name: Déposer l'APK sur le site
+        run: |
+          mkdir -p android
+          cp android-twa/app/build/outputs/apk/release/app-release.apk android/wuupp-test.apk
+          git config user.name "Claude"
+          git config user.email "noreply@anthropic.com"
+          git add android/wuupp-test.apk
+          git commit -m "APK Android de test" || exit 0
+          for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && break; sleep 5; done
