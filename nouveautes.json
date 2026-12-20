@@ -1,6 +1,14 @@
 {
-  "version": "2026-12-20-0130",
+  "version": "2026-12-20-0200",
   "notes": [
+    {
+      "version": "2026-12-20-0200",
+      "date": "20 décembre, 1 h",
+      "points": [
+        "Plainte : après la relecture, un gros bouton vert « Valider ma plainte ». Tu reçois un bip et une notification « Plainte validée ✓ », avec la référence et le QR code.",
+        "Nouvelle page « Mes plaintes » dans Profil : la référence, le QR code à montrer à l’agent et le PDF de chaque plainte."
+      ]
+    },
     {
       "version": "2026-12-20-0130",
       "date": "20 décembre, 1 h 30",
