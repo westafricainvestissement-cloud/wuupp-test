@@ -1,6 +1,15 @@
 {
-  "version": "2026-12-20-1700",
+  "version": "2026-12-20-1800",
   "notes": [
+    {
+      "version": "2026-12-20-1800",
+      "date": "20 décembre, 18 h",
+      "points": [
+        "Alertes près de chez toi : quand une personne disparaît, ceux qui sont à moins de 5 km sont prévenus en premier, puis la zone s’élargit de 5 km chaque heure.",
+        "Ta position n’est utilisée que si tu l’autorises (« Autoriser ma position » sur l’accueil, ou dans Profil). Elle est arrondie à environ 1 km.",
+        "Les annonces affichent leur distance (« à 2,1 km ») et les plus proches passent en premier."
+      ]
+    },
     {
       "version": "2026-12-20-1700",
       "date": "20 décembre, 17 h",
