@@ -1,6 +1,13 @@
 {
-  "version": "2026-12-20-1800",
+  "version": "2026-12-20-1900",
   "notes": [
+    {
+      "version": "2026-12-20-1900",
+      "date": "20 décembre, 19 h",
+      "points": [
+        "Messages vocaux : ils s’enregistrent maintenant dans un format que tous les téléphones savent lire, iPhone compris. Les anciens vocaux ont une lecture de secours."
+      ]
+    },
     {
       "version": "2026-12-20-1800",
       "date": "20 décembre, 18 h",
