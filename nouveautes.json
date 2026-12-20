@@ -1,6 +1,16 @@
 {
-  "version": "2026-12-20-1530",
+  "version": "2026-12-20-1700",
   "notes": [
+    {
+      "version": "2026-12-20-1700",
+      "date": "20 décembre, 17 h",
+      "points": [
+        "Disparitions classées par urgence (enfant, personne fragile, heures écoulées) et bouton « Partager l’alerte » sur WhatsApp ou par SMS. Les annonces se partagent aussi.",
+        "Annonces les plus utiles d’abord (récentes, avec photo, auteur de confiance, proches de ce que tu cherches). Annonces suspectes signalées, et rappel dans chaque conversation : ne paie jamais avant de voir l’objet.",
+        "Vérification avant achat plus fine : un numéro presque identique (O au lieu de 0, chiffre oublié) est signalé « à contrôler ».",
+        "Bouton « J’ai récupéré mon objet ✓ » et page Profil > Ce qui marche, avec les chiffres du test."
+      ]
+    },
     {
       "version": "2026-12-20-1530",
       "date": "20 décembre, 15 h 30",
