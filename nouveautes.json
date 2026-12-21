@@ -1,6 +1,13 @@
 {
-  "version": "2026-12-21-1745",
+  "version": "2026-12-21-1900",
   "notes": [
+    {
+      "version": "2026-12-21-1900",
+      "date": "21 décembre, 19 h",
+      "points": [
+        "Vérification avant achat : « Prévenir le propriétaire » envoie maintenant un vrai message à la personne qui a déclaré l’objet."
+      ]
+    },
     {
       "version": "2026-12-21-1745",
       "date": "21 décembre, 17 h 45",
