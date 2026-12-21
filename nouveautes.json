@@ -1,6 +1,13 @@
 {
-  "version": "2026-12-21-1900",
+  "version": "2026-12-21-2130",
   "notes": [
+    {
+      "version": "2026-12-21-2130",
+      "date": "21 décembre, 21 h 30",
+      "points": [
+        "Notifications : une notification déjà vue ne ressonne plus à chaque ouverture de Wuupp. Elle reste dans l’onglet Notifications."
+      ]
+    },
     {
       "version": "2026-12-21-1900",
       "date": "21 décembre, 19 h",
