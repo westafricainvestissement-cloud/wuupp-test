@@ -1,6 +1,13 @@
 {
-  "version": "2026-12-20-1900",
+  "version": "2026-12-21-1745",
   "notes": [
+    {
+      "version": "2026-12-21-1745",
+      "date": "21 décembre, 17 h 45",
+      "points": [
+        "Messagerie : le bouton « Je l’ai vu / trouvé » ouvre toujours la conversation, même avec une personne à qui tu avais déjà écrit avant le 20 décembre."
+      ]
+    },
     {
       "version": "2026-12-20-1900",
       "date": "20 décembre, 19 h",
