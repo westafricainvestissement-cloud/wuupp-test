@@ -1,0 +1,283 @@
+{
+  "version": "2026-12-23-0000",
+  "notes": [
+    {
+      "version": "2026-12-23-0000",
+      "date": "23 décembre",
+      "points": [
+        "Nouveau lien de test."
+      ]
+    },
+    {
+      "version": "2026-12-22-1215",
+      "date": "22 décembre",
+      "points": [
+        "Nouveau lien de test."
+      ]
+    },
+    {
+      "version": "2026-12-21-2130",
+      "date": "21 décembre, 21 h 30",
+      "points": [
+        "Notifications : une notification déjà vue ne ressonne plus à chaque ouverture de Wuupp. Elle reste dans l’onglet Notifications."
+      ]
+    },
+    {
+      "version": "2026-12-21-1900",
+      "date": "21 décembre, 19 h",
+      "points": [
+        "Vérification avant achat : « Prévenir le propriétaire » envoie maintenant un vrai message à la personne qui a déclaré l’objet."
+      ]
+    },
+    {
+      "version": "2026-12-21-1745",
+      "date": "21 décembre, 17 h 45",
+      "points": [
+        "Messagerie : le bouton « Je l’ai vu / trouvé » ouvre toujours la conversation, même avec une personne à qui tu avais déjà écrit avant le 20 décembre."
+      ]
+    },
+    {
+      "version": "2026-12-20-1900",
+      "date": "20 décembre, 19 h",
+      "points": [
+        "Messages vocaux : ils s’enregistrent maintenant dans un format que tous les téléphones savent lire, iPhone compris. Les anciens vocaux ont une lecture de secours."
+      ]
+    },
+    {
+      "version": "2026-12-20-1800",
+      "date": "20 décembre, 18 h",
+      "points": [
+        "Alertes près de chez toi : quand une personne disparaît, ceux qui sont à moins de 5 km sont prévenus en premier, puis la zone s’élargit de 5 km chaque heure.",
+        "Ta position n’est utilisée que si tu l’autorises (« Autoriser ma position » sur l’accueil, ou dans Profil). Elle est arrondie à environ 1 km.",
+        "Les annonces affichent leur distance (« à 2,1 km ») et les plus proches passent en premier."
+      ]
+    },
+    {
+      "version": "2026-12-20-1700",
+      "date": "20 décembre, 17 h",
+      "points": [
+        "Disparitions classées par urgence (enfant, personne fragile, heures écoulées) et bouton « Partager l’alerte » sur WhatsApp ou par SMS. Les annonces se partagent aussi.",
+        "Annonces les plus utiles d’abord (récentes, avec photo, auteur de confiance, proches de ce que tu cherches). Annonces suspectes signalées, et rappel dans chaque conversation : ne paie jamais avant de voir l’objet.",
+        "Vérification avant achat plus fine : un numéro presque identique (O au lieu de 0, chiffre oublié) est signalé « à contrôler ».",
+        "Bouton « J’ai récupéré mon objet ✓ » et page Profil > Ce qui marche, avec les chiffres du test."
+      ]
+    },
+    {
+      "version": "2026-12-20-1530",
+      "date": "20 décembre, 15 h 30",
+      "points": [
+        "Nouveau : rapprochement automatique. Quand quelqu’un déclare un objet trouvé, Wuupp cherche seul les pertes qui lui ressemblent (numéro, marque, couleur, description, lieu, date) et prévient les deux personnes, avec les raisons. Les ressemblances s’affichent aussi sur ton annonce."
+      ]
+    },
+    {
+      "version": "2026-12-20-1100",
+      "date": "20 décembre, 11 h",
+      "points": [
+        "Wuupp existe en app Android de test : télécharge le fichier sur westafricainvestissement-cloud.github.io/wuupp-test/android/wuupp-test.apk, ouvre-le et accepte l’installation. Toutes les fonctions sont les mêmes et elle se met à jour toute seule."
+      ]
+    },
+    {
+      "version": "2026-12-20-1030",
+      "date": "20 décembre, 10 h 30",
+      "points": [
+        "Après « Valider ma plainte », le bouton « Télécharger ma copie (PDF + QR code) » est juste sous le QR code, avec « Partager ma copie » (WhatsApp, e-mail…) sur les téléphones qui le permettent. Aussi dans Profil > Mes plaintes et sur la page d’essai."
+      ]
+    },
+    {
+      "version": "2026-12-20-0945",
+      "date": "20 décembre, 9 h 45",
+      "points": [
+        "La plainte rédigée par l’IA est maintenant gratuite pour tout le monde : porter plainte ne doit jamais coûter d’argent.",
+        "Messages privés mieux protégés : seules les deux personnes d’une conversation peuvent la lire. Les conversations commencées avant cette mise à jour n’apparaissent plus : recommence-les depuis l’annonce."
+      ]
+    },
+    {
+      "version": "2026-12-20-0900",
+      "date": "20 décembre, 9 h",
+      "points": [
+        "Tu peux installer Wuupp sur ton téléphone avec la nouvelle icône (l’agent au chapeau et aux lunettes orange). Sur Android : menu ⋮ du navigateur, « Ajouter à l’écran d’accueil ». Sur iPhone : bouton Partager, « Sur l’écran d’accueil »."
+      ]
+    },
+    {
+      "version": "2026-12-20-0300",
+      "date": "20 décembre, 3 h",
+      "points": [
+        "Wuupp a passé un audit de sécurité complet : tous les tests de fonctionnement réussis, et 14 attaques sur 15 bloquées sur la base en ligne. La dernière (lecture des messages) sera réglée avant le lancement public.",
+        "Tu peux tout tester : annonce dictée ou écrite, plainte en 3 écrans avec validation et QR code, page « Mes plaintes » dans Profil."
+      ]
+    },
+    {
+      "version": "2026-12-20-0215",
+      "date": "20 décembre, 1 h",
+      "points": [
+        "Plainte : après la relecture, un gros bouton vert « Valider ma plainte ». Tu reçois un bip et une notification « Plainte validée ✓ », avec la référence et le QR code.",
+        "Nouvelle page « Mes plaintes » dans Profil : la référence, le QR code à montrer à l’agent et le PDF de chaque plainte.",
+        "Sécurité renforcée : une fiche de personne disparue ne peut plus être prise par quelqu’un d’autre."
+      ]
+    },
+    {
+      "version": "2026-12-20-0130",
+      "date": "20 décembre, 1 h 30",
+      "points": [
+        "Nouvelle annonce plus simple : tu dis (ou tu écris) ce que c’est, où et quand. Wuupp remplit l’annonce, tu vérifies d’un coup d’œil et tu publies.",
+        "Plainte : Wuupp choisit seul le bon service d’après le lieu. Tu gardes juste le choix Police ou Gendarmerie.",
+        "La saisie vocale reste toujours en français."
+      ]
+    },
+    {
+      "version": "2026-12-20-0045",
+      "date": "20 décembre, 0 h 45",
+      "points": [
+        "Porter plainte devient très simple : tu touches le gros micro et tu racontes ce qui s’est passé. Wuupp en tire la nature des faits, la date, le lieu et les objets.",
+        "Tu vérifies en un coup d’œil et tu corriges seulement ce qui est faux. Plus besoin de connaître le nom du commissaire : Wuupp propose le bon commissariat ou la bonne brigade d’après le lieu, et tu peux le changer dans le texte final."
+      ]
+    },
+    {
+      "version": "2026-12-20-0015",
+      "date": "20 décembre, 0 h 15",
+      "points": [
+        "Nouveau design « Agent de nuit » : écran sombre, plus calme et plus lisible, gros textes et gros boutons.",
+        "Nouveau logo : l’agent au chapeau et aux lunettes orange, dans un bouclier. Il sert aussi d’icône sur le téléphone.",
+        "Toutes les fonctions restent les mêmes, avec la même sécurité."
+      ]
+    },
+    {
+      "version": "2026-12-19-2345",
+      "date": "19 décembre, 23 h 45",
+      "points": [
+        "La commande vocale en wolof est retirée pour le moment : elle reviendra avec une solution plus fiable. « Parle à Wuupp » et la dictée marchent en français."
+      ]
+    },
+    {
+      "version": "2026-12-19-2330",
+      "date": "19 décembre, 23 h 30",
+      "points": [
+        "« Parle à Wuupp » t’écoute maintenant tout seul après t’avoir parlé : dis ce que tu veux faire, Wuupp ouvre la bonne page.",
+        "Tu peux parler en français ou en wolof (choix « Je parle : Français / Wolof »). L’IA de Wuupp comprend aussi le mélange des deux.",
+        "Partout où l’on écrit, le micro permet de dicter, en français ou en wolof (le texte est écrit en français). Écrire et parler restent toujours possibles, ensemble."
+      ]
+    },
+    {
+      "version": "2026-12-19-2245",
+      "date": "19 décembre, 22 h 45",
+      "points": [
+        "Nouvelle page « Toutes les annonces » : tous les objets déclarés perdus ou volés, avec le Top 3, 5, 10 et 20 à la une (onglet Objets).",
+        "Le Top 20 s’ajoute aux places à mettre en avant sur ton annonce.",
+        "Nouvelle page « Toutes les personnes disparues » (onglet Disparus) : toujours gratuite, les enfants et les plus récentes d’abord."
+      ]
+    },
+    {
+      "version": "2026-12-19-2215",
+      "date": "19 décembre, 22 h 15",
+      "points": [
+        "Après chaque vérification avant achat, tu reçois un message avec le résultat : « déclaré volé », « déclaré perdu », « à contrôler » ou « aucune déclaration ». Il reste dans Notifications.",
+        "Nouveau : vérifier un objet sans numéro (bijou, sac, montre) par sa description : type, couleur, gravure.",
+        "En publiant un bijou ou un objet, tu peux ajouter son numéro de série ou son poinçon pour qu’un acheteur puisse le vérifier."
+      ]
+    },
+    {
+      "version": "2026-12-19-2130",
+      "date": "19 décembre, 21 h 30",
+      "points": [
+        "Mets ton annonce en avant : Top 3, Top 5 ou Top 10, aux enchères. Le Top est refait toutes les 30 minutes, avec les nouveaux arrivés.",
+        "Plainte rédigée par l’IA : 500 F par Wave ou Orange Money. La version simple reste gratuite, et porter plainte au commissariat aussi.",
+        "Engarder Premium (objets illimités) et étiquettes QR « Si trouvé ». Paiements simulés pendant le test : aucun argent n’est débité.",
+        "Nouvel écran « Modèle économique » dans Profil. Les personnes disparues restent toujours gratuites."
+      ]
+    },
+    {
+      "version": "2026-12-19-2030",
+      "date": "19 décembre, 20 h 30",
+      "points": [
+        "Vérifier par photo : l’IA reconnaît l’objet, puis compare ta photo à celles des objets déclarés volés, perdus, trouvés ou engardés.",
+        "Personnes disparues : Wuupp propose les fiches « personne trouvée » qui pourraient correspondre (d’après la description, jamais le visage).",
+        "Sur ta fiche de disparition, un bouton prépare ta déclaration à la Police ou à la Gendarmerie."
+      ]
+    },
+    {
+      "version": "2026-12-19-1900",
+      "date": "19 décembre, 19 h",
+      "points": [
+        "Plainte : un bip et le bandeau « Plainte enregistrée ✓ » te confirment qu’elle est prête.",
+        "Ton prénom, ton nom et ton numéro de téléphone sont obligatoires dans la plainte. Ils sont déjà remplis d’après ton compte : tu vérifies et tu continues."
+      ]
+    },
+    {
+      "version": "2026-12-19-1830",
+      "date": "19 décembre, 18 h 30",
+      "points": [
+        "Plainte : l’IA respecte les usages au Sénégal. Elle adresse la plainte au Commissaire du commissariat central ou au Commandant de brigade de la Gendarmerie, et le trouve d’après le lieu des faits si tu ne sais pas.",
+        "Ton récit est gardé en entier, dans l’ordre, sans rien inventer."
+      ]
+    },
+    {
+      "version": "2026-12-19-1830",
+      "date": "19 décembre, 18 h 30",
+      "points": [
+        "Plainte : l’IA respecte les usages au Sénégal. Elle adresse la plainte au Commissaire du commissariat central ou au Commandant de brigade de la Gendarmerie, et le trouve d’après le lieu des faits si tu ne sais pas.",
+        "Ton récit est gardé en entier, dans l’ordre, sans rien inventer."
+      ]
+    },
+    {
+      "version": "2026-12-19-1700",
+      "date": "19 décembre, 17 h",
+      "points": [
+        "Plainte : l’IA écoute ton récit enregistré (français ou wolof), l’écrit au propre, puis rédige ta plainte. Tu relis, tu corriges et tu valides."
+      ]
+    },
+    {
+      "version": "2026-12-19-1630",
+      "date": "19 décembre, 16 h 30",
+      "points": [
+        "Plainte : tu peux raconter ce qui s’est passé en parlant, aussi longtemps que tu veux, avec des pauses. Touche « J’ai fini » quand tu as tout dit.",
+        "Wuupp remet ton récit au propre. Tu l’écoutes ou le relis, tu corriges, puis tu valides."
+      ]
+    },
+    {
+      "version": "2026-12-19-1545",
+      "date": "19 décembre, 15 h 45",
+      "points": [
+        "Sur ta propre annonce de perte ou de vol, un bouton « Porter plainte » (facultatif) prépare ta plainte avec l’objet, la date et le lieu déjà remplis.",
+        "Ta plainte reste privée : les autres utilisateurs ne la voient jamais."
+      ]
+    },
+    {
+      "version": "2026-12-19-1430",
+      "date": "19 décembre, 14 h 30",
+      "points": [
+        "Les photos sont facultatives : une seule photo suffit pour publier une annonce, ou même aucune. Tu peux en mettre jusqu’à 3 si tu les as."
+      ]
+    },
+    {
+      "version": "2026-12-19-1345",
+      "date": "19 décembre, 13 h 45",
+      "points": [
+        "Tes messages affichent « 🕓 envoi… » puis « ✓✓ envoyé » dès qu’ils sont partis, avec un petit bip.",
+        "Quand tu publies une annonce, un bip et le bandeau « Annonce en ligne ✓ » te confirment qu’elle est visible par tous.",
+        "Si un envoi échoue, tu vois « ⚠ pas envoyé » : réessaie."
+      ]
+    },
+    {
+      "version": "2026-12-19-1330",
+      "date": "19 décembre, 13 h 30",
+      "points": [
+        "Messages vocaux : dans une conversation, touche le micro orange, parle (60 s maximum), puis touche la flèche verte pour envoyer. La poubelle annule.",
+        "Pour écrire en parlant, utilise le petit bouton dans la zone de texte.",
+        "Sonneries : choisis Wuupp, Douce, Alarme ou Silencieux dans Notifications (la cloche en haut de l’accueil). Les alertes disparition sonnent toujours.",
+        "Notifications du téléphone même quand Wuupp est en arrière-plan : touche « Recevoir aussi quand l’app est fermée » dans Notifications."
+      ]
+    },
+    {
+      "version": "2026-12-18-2330",
+      "date": "18 décembre, 23 h 30",
+      "points": [
+        "Disparus : boutons « Je l’ai retrouvé(e) » et « Je l’ai vu(e) » sur chaque fiche, pour écrire tout de suite à la famille.",
+        "La famille peut indiquer que la personne est retrouvée : l’alerte s’arrête et tout le monde est prévenu.",
+        "Nouveau : « J’ai trouvé une personne », pour un enfant perdu ou une personne désorientée.",
+        "Messagerie : envoi de photos et de ta position (environ 100 m près).",
+        "Après chaque publication, Wuupp confirme « Annonce en ligne ✓ ».",
+        "Le bouton « Écouter » fonctionne sur Android."
+      ]
+    }
+  ]
+}
