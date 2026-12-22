@@ -1,0 +1,31 @@
+{
+  "name": "Wuupp",
+  "short_name": "Wuupp",
+  "description": "Objets perdus, volés ou retrouvés, et personnes disparues au Sénégal.",
+  "lang": "fr",
+  "start_url": "/wuupp-test/tz927pch/",
+  "scope": "/wuupp-test/tz927pch/",
+  "display": "standalone",
+  "background_color": "#0D2A30",
+  "theme_color": "#0D2A30",
+  "icons": [
+    {
+      "src": "/wuupp-test/tz927pch/icones/wuupp-icone-carre-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/wuupp-test/tz927pch/icones/wuupp-icone-carre-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/wuupp-test/tz927pch/icones/wuupp-icone-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
