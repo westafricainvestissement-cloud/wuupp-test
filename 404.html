@@ -1,85 +1,24 @@
 <!doctype html>
 <html lang="fr">
-  <head>
-<script>if (location.pathname.indexOf("/wuupp-test/tz927pch/") !== 0) location.replace('/wuupp-test/');</script>
-    <meta charset="utf-8" />
-    <meta httpEquiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no" />
-    <title>Wuupp</title>
-    <!-- The `react-native-web` recommended style reset: https://necolas.github.io/react-native-web/docs/setup/#root-element -->
-    <style id="expo-reset">
-      /* These styles make the body full-height */
-      html,
-      body {
-        height: 100%;
-      }
-      /* These styles disable body scrolling if you are using <ScrollView> */
-      body {
-        overflow: hidden;
-      }
-      /* These styles make the root element full-height */
-      #root {
-        display: flex;
-        height: 100%;
-        flex: 1;
-      }
-    </style>
-  <meta name="theme-color" content="#0D2A30">
-<link rel="icon" href="/wuupp-test/tz927pch/favicon.ico"/>
-<link rel="manifest" href="/wuupp-test/tz927pch/manifest.webmanifest" />
-<link rel="apple-touch-icon" sizes="180x180" href="/wuupp-test/tz927pch/icones/wuupp-icone-carre-180.png" />
-<meta name="apple-mobile-web-app-title" content="Wuupp" />
-
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
 <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-<meta http-equiv="Pragma" content="no-cache" />
-<meta http-equiv="Expires" content="0" />
-<script>
-(function () {
-  var home = "/wuupp-test/tz927pch/";
-  var mine = "entry-3e6365584de7aed1cb2e414fa60beee6.js";
-  var busy = false, first = true;
-  function offer() {
-    if (document.getElementById('wuupp-maj')) return;
-    var b = document.createElement('button');
-    b.id = 'wuupp-maj';
-    b.type = 'button';
-    b.textContent = 'Nouvelle version de Wuupp disponible · Toucher pour mettre à jour';
-    b.setAttribute('style', 'position:fixed;left:50%;transform:translateX(-50%);bottom:96px;z-index:99999;max-width:92%;padding:12px 18px;border:0;border-radius:999px;background:#23879A;color:#fff;font:600 15px system-ui,sans-serif;box-shadow:0 6px 20px rgba(0,0,0,.25);cursor:pointer');
-    b.addEventListener('click', function () { location.replace(home + '?v=' + Date.now()); });
-    document.body.appendChild(b);
-  }
-  function check() {
-    if (busy) return; busy = true;
-    fetch(home + 'index.html?v=' + Date.now(), { cache: 'no-store' })
-      .then(function (r) { return r.ok ? r.text() : ''; })
-      .then(function (t) {
-        var m = t.match(/entry-[0-9a-f]+\.js/);
-        if (!m || m[0] === mine) return;
-        // Pendant la mise en ligne, certains serveurs donnent encore l'ancienne page : une seule tentative par minute.
-        var k = 'wuupp-maj', last = {};
-        try { last = JSON.parse(sessionStorage.getItem(k) || '{}'); } catch (e) {}
-        if (last.to === m[0] && Date.now() - last.at < 60000) return;
-        // Quelqu'un est en train d'écrire : on propose au lieu de recharger (rien n'est perdu).
-        var typing = [].some.call(document.querySelectorAll('input:not([type=file]), textarea'), function (e) { return e.value && e.value.trim(); });
-        if (typing && !first) return offer();
-        try { sessionStorage.setItem(k, JSON.stringify({ to: m[0], at: Date.now() })); } catch (e) {}
-        location.replace(home + '?v=' + Date.now());
-      })
-      .catch(function () {})
-      .then(function () { busy = false; first = false; });
-  }
-  check();
-  document.addEventListener('visibilitychange', function () { if (document.visibilityState === 'visible') check(); });
-  setInterval(function () { if (document.visibilityState === 'visible') check(); }, 300000);
-})();
-</script>
+<meta name="robots" content="noindex" />
+<title>Wuupp · tests clôturés</title>
+<link rel="icon" href="/wuupp-test/favicon.ico" />
+<!-- wuupp-clos entry-11111111111111111111111111111111.js : fait recharger les applis encore ouvertes vers cette page -->
+<style>
+  html,body{margin:0;height:100%;background:#0D2A30;color:#E9F3F5;font:20px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  main{min-height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:28px;padding:32px 24px;box-sizing:border-box;text-align:center}
+  img{width:min(220px,55vw);height:auto}
+  h1{font-size:26px;font-weight:600;margin:0}
+</style>
 </head>
-
-  <body>
-    <!-- Use static rendering with Expo Router to support running without JavaScript. -->
-    <noscript> You need to enable JavaScript to run this app. </noscript>
-    <!-- The root element for your Expo app. -->
-    <div id="root"></div>
-  <script src="/wuupp-test/tz927pch/_expo/static/js/web/__expo-metro-runtime-6e3724ee93cf01d4fc4eda69f1d718fc.js" defer></script><script src="/wuupp-test/tz927pch/_expo/static/js/web/__common-03d9dff10989eae1227b0be519659019.js" defer></script><script src="/wuupp-test/tz927pch/_expo/static/js/web/entry-3e6365584de7aed1cb2e414fa60beee6.js" defer></script>
+<body>
+<main>
+  <img src="/wuupp-test/logo-wuupp.svg" alt="Wuupp" />
+  <h1>Les tests de Wuupp sont clôturés.</h1>
+</main>
 </body>
 </html>
