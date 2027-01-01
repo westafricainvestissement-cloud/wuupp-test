@@ -1,4 +1,4 @@
-# Fabrique l'app Android de test (fichier APK) et la dépose dans android/wuupp-test.apk du site.
+# Fabrique l'app Android de test (fichier APK) et la dépose dans android/a4vqcli836/wuupp.apk du site (ouvre /wuupp-test/nsn35897yu/).
 name: APK Android
 on:
   push:
@@ -25,10 +25,10 @@ jobs:
         run: gradle assembleRelease --no-daemon --stacktrace
       - name: Déposer l'APK sur le site
         run: |
-          mkdir -p android
-          cp android-twa/app/build/outputs/apk/release/app-release.apk android/wuupp-test.apk
+          mkdir -p android/a4vqcli836
+          cp android-twa/app/build/outputs/apk/release/app-release.apk android/a4vqcli836/wuupp.apk
           git config user.name "Claude"
           git config user.email "noreply@anthropic.com"
-          git add android/wuupp-test.apk
+          git add android/a4vqcli836/wuupp.apk
           git commit -m "APK Android de test" || exit 0
           for i in 1 2 3; do git pull --rebase -q origin main && git push -q origin main && break; sleep 5; done

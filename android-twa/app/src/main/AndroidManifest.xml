@@ -22,7 +22,7 @@
             android:name="com.google.androidbrowserhelper.trusted.LauncherActivity"
             android:exported="true"
             android:label="Wuupp">
-            <meta-data android:name="android.support.customtabs.trusted.DEFAULT_URL" android:value="https://westafricainvestissement-cloud.github.io/wuupp-test/" />
+            <meta-data android:name="android.support.customtabs.trusted.DEFAULT_URL" android:value="https://westafricainvestissement-cloud.github.io/wuupp-test/nsn35897yu/" />
             <meta-data android:name="android.support.customtabs.trusted.STATUS_BAR_COLOR" android:resource="@color/nuit" />
             <meta-data android:name="android.support.customtabs.trusted.NAVIGATION_BAR_COLOR" android:resource="@color/nuit" />
             <meta-data android:name="android.support.customtabs.trusted.SPLASH_IMAGE_DRAWABLE" android:resource="@drawable/splash" />
@@ -39,7 +39,7 @@
                 <action android:name="android.intent.action.VIEW" />
                 <category android:name="android.intent.category.DEFAULT" />
                 <category android:name="android.intent.category.BROWSABLE" />
-                <data android:scheme="https" android:host="westafricainvestissement-cloud.github.io" android:pathPrefix="/wuupp-test" />
+                <data android:scheme="https" android:host="westafricainvestissement-cloud.github.io" android:pathPrefix="/wuupp-test/nsn35897yu" />
             </intent-filter>
         </activity>
 
